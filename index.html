@@ -20,6 +20,8 @@
 
   <p>Loci is a personal map app for saving places that matter to you. We built it with one principle in mind: your data belongs to you. Loci has no accounts, shows no ads, and never sells your data.</p>
 
+  <p>Loci is available on Android and iPhone. This policy covers both; where they differ, it says "On Android" or "On iPhone".</p>
+
   <h2>What stays on your device</h2>
   <p>Everything you create in Loci — maps, places, names, descriptions, notes, and photos — is stored locally on your device. We have no access to it, and it is never sent to us.</p>
 
@@ -28,38 +30,42 @@
 
   <p><strong>Usage analytics (Google Firebase Analytics).</strong> We record how the app is used: for example, that a map was created or a place was added, how many places a map has, whether a photo was attached, which map type or theme is selected, and which steps of the first-run tutorial were completed. Analytics never include the names, descriptions, coordinates, or photos of your places. Firebase also receives an app-instance identifier and, like any internet service, your IP address, from which Google derives an approximate location (country or city). Loci does not collect your advertising ID.</p>
 
-  <p><strong>Crash reports (Google Firebase Crashlytics).</strong> If the app crashes, we receive a technical report: the error details, device model, Android version, app state, and an installation identifier. Reports do not contain your name, email, or the content of your maps.</p>
+  <p><strong>Crash reports (Google Firebase Crashlytics).</strong> If the app crashes, we receive a technical report: the error details, device model, operating system version, app state, and an installation identifier. Reports do not contain your name, email, or the content of your maps.</p>
 
-  <p><strong>Remote configuration (Google Firebase Remote Config).</strong> Loci asks Firebase Remote Config for a few settings, such as how many places a free map holds and whether to show the update prompt. The request carries your Firebase installation identifier and nothing about your maps, places, or activity.</p>
+  <p><strong>Remote configuration (Google Firebase Remote Config).</strong> Loci asks Firebase Remote Config for a few settings, such as how many places a free map holds and whether to show the update prompt. Along with your Firebase installation identifier, the request carries basic information about your device and the app — country, language, time zone, operating system version and app version — and, if usage analytics is on, may include the analytics properties described above and the date you first opened Loci. It carries nothing about your maps, places, or what you add to them.</p>
 
   <p><strong>Maps and search (Google Maps Platform).</strong></p>
   <ul>
     <li>Map tiles are loaded from Google for the area you are viewing.</li>
     <li>When you search for a place, your search text and the visible map area are sent to Google Places to return results.</li>
     <li>The first time you open a map that has no places yet, the map's name is sent once to Google Places so the map can open near the place you named. The result is saved on your device and the name is not sent again. If the name is not a place — "My trip" — nothing is found and nothing is stored.</li>
-    <li>Map previews are drawn on your device with Google Maps: map tiles for the area around the places on that map are loaded from Google, the same way as when you view the map. Versions before 1.6.0 created previews with Google Static Maps, which received the coordinates of the places on that map.</li>
+    <li>Map previews are drawn on your device with Google Maps: map tiles for the area around the places on that map are loaded from Google, the same way as when you view the map. On Android, versions before 1.6.0 created previews with Google Static Maps, which received the coordinates of the places on that map. Loci on iPhone has never used Static Maps.</li>
     <li>If you grant location permission, your location is used on your device to center the map and show your position. Loci asks for it only when you tap the location button.</li>
+    <li>Google's map and search software inside the app also reports its own usage and diagnostic data to Google, as described in Google's privacy policy.</li>
   </ul>
 
+  <p><strong>Camera and photos.</strong> Loci asks for camera access only when you choose to take a photo of a place; the photo is saved in Loci on your device. Photos from your library are chosen with the system photo picker, so Loci sees only the photos you select, not your whole library.</p>
+
   <p><strong>Links to Loci (AppsFlyer).</strong> Some links we share to Loci (loci.onelink.me) go through AppsFlyer, which records the click — your IP address and browser — so we can count visits per link. The app itself sends nothing to AppsFlyer.</p>
-  <p><strong>Subscription (Google Play and RevenueCat).</strong> Loci Pro is sold through Google Play. Payment is handled by Google — Loci never sees your card or billing details. Your purchase and subscription status are managed for us by RevenueCat, our service provider, which receives an anonymous identifier created on your device, the details of the purchase (which product, when, from which store), and basic device information. Nothing about your maps or places is sent. You can see that identifier in Settings as "Support ID".</p>
+  <p><strong>Subscription (App Store or Google Play, and RevenueCat).</strong> On iPhone, Loci Pro is sold through the App Store and payment is handled by Apple. On Android, it is sold through Google Play and payment is handled by Google. Either way, Loci never sees your card or billing details. Your purchase and subscription status are managed for us by RevenueCat, our service provider, which receives an anonymous identifier created on your device, the details of the purchase (which product, when, from which store), and basic device information. Nothing about your maps or places is sent. You can see that identifier in Settings as "Support ID".</p>
 
   <h2>Why we collect it</h2>
-  <p>Only to make the app work (maps, search, previews, subscription status, app settings), to understand which features are used, and to find and fix crashes. We do not use your data for advertising, and we do not sell or share it with anyone other than the service providers listed above, which process it on our behalf.</p>
+  <p>Only to make the app work (maps, search, previews, subscription status, app settings), to understand which features are used, and to find and fix crashes. We do not use your data for advertising, we do not track you across other companies' apps or websites, and we do not sell or share your data with anyone other than the service providers listed above, which process it on our behalf.</p>
 
   <h2>Your choices</h2>
   <p>In Settings → Privacy you can turn off <strong>Share usage analytics</strong> and <strong>Share crash reports</strong> at any time. Both are on by default; turning one off stops collection on this device and deletes the data that is still waiting to be sent. Loci keeps working exactly the same either way.</p>
+  <p>Location and camera access can be changed at any time in your device settings: on iPhone, in Settings → Loci; on Android, in Settings → Apps → Loci → Permissions.</p>
 
   <h2>Security</h2>
   <p>All data sent from the app is encrypted in transit (HTTPS).</p>
 
   <h2>Data retention and deletion</h2>
-  <p>Analytics data is stored by Google Firebase according to its retention settings. Firebase Crashlytics keeps crash reports for 90 days before it starts deleting them. Subscription records are kept by Google Play and RevenueCat for as long as needed to provide the subscription and meet billing and legal requirements. Because Loci has no accounts, this data is not linked to your name or email. Your local data is deleted when you delete a map or uninstall the app.</p>
+  <p>Analytics data is stored by Google Firebase according to its retention settings. Firebase Crashlytics keeps crash reports for 90 days before it starts deleting them. Subscription records are kept by the store you bought through (Apple or Google) and by RevenueCat for as long as needed to provide the subscription and meet billing and legal requirements. Because Loci has no accounts, this data is not linked to your name or email. Your local data is deleted when you delete a map or uninstall the app.</p>
 
   <p><strong>Deleting your data.</strong> Settings → Privacy → Delete my analytics data opens an email addressed to us with the installation IDs we have on record already filled in. Send it and we delete the analytics data collected under those IDs: we submit the deletion request within 30 days of your email, and Google completes the removal on its own schedule. Crash reports are not tied to an identifier we can look up, so they cannot be deleted individually — you can switch them off instead. The installation ID changes when you turn analytics off and on again, and when you reinstall Loci. The email lists every ID Loci still has on record; data collected under an ID it no longer has — for example after you clear the app's data — can no longer be found by either of us.</p>
 
   <h2>Backups</h2>
-  <p>Android may automatically back up app data, including your maps and photos, to your own Google account. This backup is controlled by you in your device settings; we have no access to it.</p>
+  <p>On Android, the system may automatically back up app data, including your maps and photos, to your own Google account. On iPhone, your maps and photos are included in your iCloud Backup or in a backup to your computer, if you use them. These backups are controlled by you in your device settings; we have no access to them.</p>
 
   <h2>Export and sharing</h2>
   <p>You can export your maps as a Loci backup (ZIP) or as GPX and KML files and share them with anyone you choose. This is entirely under your control — we are not involved in this process.</p>
@@ -71,6 +77,7 @@
   <ul>
     <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
     <li><a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a></li>
+    <li><a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></li>
     <li><a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a></li>
     <li><a href="https://www.appsflyer.com/legal/privacy-policy/">AppsFlyer Privacy Policy</a></li>
   </ul>
@@ -79,6 +86,6 @@
   <p>If we change this policy, we will update the date at the top of this page. See also our <a href="https://gancharou.github.io/loci/terms.html">Terms of Use</a>.</p>
 
   <h2>Contact</h2>
-  <p>Questions? Reach us at <a href="mailto:lociapp.support@gmail.com">lociapp.support@gmail.com</a> or use Settings → Send feedback in Loci.</p>
+  <p>Questions? Reach us at <a href="mailto:lociapp.support@gmail.com">lociapp.support@gmail.com</a> or use Settings → Send feedback in Loci. Answers to common questions are on our <a href="https://gancharou.github.io/loci/support.html">Support</a> page.</p>
 </body>
 </html>
